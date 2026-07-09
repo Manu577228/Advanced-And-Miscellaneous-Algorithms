@@ -1,4 +1,4 @@
-# 🚀 Advanced and Miscellaneous Algorithms
+# 🚀 Advanced and Miscellaneous Algorithms !
 
 Welcome to **Advanced-And-Miscellaneous-Algorithms**, a curated collection of **advanced algorithmic implementations** in both **Java** and **Python** — designed for **competitive programmers**, **software engineers**, and **students preparing for interviews or coding competitions**.
 
